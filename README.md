@@ -14,7 +14,7 @@ Connecting smart IoT technology with intelligent health insights.
 
 ---
 
-## **About**
+## About
 
 Nourix Health brings smart health monitoring and personalized wellness together in one connected ecosystem.
 
@@ -22,7 +22,7 @@ Powered by IoT and AI, it connects a smart weighing scale to a mobile applicatio
 
 From weight tracking to AI food scanning, meal planning, and workout recommendations, Nourix makes managing your health simpler and smarter.
 
-## **Features**
+## Features
 
 | Feature | Description |
 |---|---|
@@ -34,7 +34,7 @@ From weight tracking to AI food scanning, meal planning, and workout recommendat
 | Progress Tracking | Monitor health improvements over time. |
 | Digital Health Passport | Your health information in one place. |
 
-## **How It Works**
+## How It Works
 
 ```mermaid
 flowchart TD
@@ -45,6 +45,7 @@ flowchart TD
     C --> F[Meal Planning]
     C --> G[Workout Recommendations]
     C --> H[Digital Health Passport]
+```
 
 
 Downloads
