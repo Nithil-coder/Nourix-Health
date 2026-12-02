@@ -7,7 +7,7 @@
 An AI-powered health monitoring and wellness ecosystem.  
 Connecting smart IoT technology with intelligent health insights.
 
-[![GitHub Stars](https://img.shields.io/github/stars/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/Nithil-coder/Nourix-Health?label=STARS&style=for-the-badge&logo=github&color=222222)](https://github.com/Nithil-coder/Nourix-Health/stargazers)
 [![Downloads](https://img.shields.io/github/downloads/Nithil-coder/Nourix-Health/total?style=for-the-badge&label=DOWNLOADS&color=222222)](https://github.com/Nithil-coder/Nourix-Health/releases)
 [![Latest Release](https://img.shields.io/github/v/release/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/releases)
 [![Issues](https://img.shields.io/github/issues/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/issues)
