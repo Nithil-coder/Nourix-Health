@@ -1,19 +1,21 @@
 # NOURIX HEALTH
-#Created by Nithil
 
 ### Measure. Understand. Improve.
 
-\<p align="center">   An AI-powered health monitoring and wellness ecosystem.   \<br/>   Connecting smart IoT technology with intelligent health insights. \</p>
+**Created by Nithil**
 
-\<p align="center">   \<a href="[https://github.com/YOUR_USERNAME/YOUR_REPO/stargazers](https://github.com/YOUR_USERNAME/YOUR_REPO/stargazers)">     \<img src="[https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=black](https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge\&color=black)" />   \</a>   \<a href="[https://github.com/YOUR_USERNAME/YOUR_REPO/releases](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)">     \<img src="[https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=black](https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=for-the-badge\&color=black)" />   \</a>   \<a href="[https://github.com/YOUR_USERNAME/YOUR_REPO/issues](https://github.com/YOUR_USERNAME/YOUR_REPO/issues)">     \<img src="[https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=black](https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge\&color=black)" />   \</a>   \<a href="[https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/LICENSE](https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/LICENSE)">     \<img src="[https://img.shields.io/github/license/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=black](https://img.shields.io/github/license/YOUR_USERNAME/YOUR_REPO?style=for-the-badge\&color=black)" />   \</a> \</p>
+An AI-powered health monitoring and wellness ecosystem.  
+Connecting smart IoT technology with intelligent health insights.
 
-\<p align="center">   \<a href="#about">About\</a> •   \<a href="#features">Features\</a> •   \<a href="#how-it-works">How It Works\</a> •   \<a href="#technology-stack">Technology\</a> •   \<a href="#getting-started">Getting Started\</a> \</p>
+[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)
+[![Issues](https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/issues)
 
 ---
 
 ## About
 
-**Nourix Health** brings smart health monitoring and personalized wellness together in one connected ecosystem.
+Nourix Health brings smart health monitoring and personalized wellness together in one connected ecosystem.
 
 Powered by IoT and AI, it connects a smart weighing scale to a mobile application, transforming everyday measurements into meaningful health insights.
 
@@ -21,15 +23,15 @@ From weight tracking to AI food scanning, meal planning, and workout recommendat
 
 ## Features
 
-| Feature                 | Description                                    |
-| ----------------------- | ---------------------------------------------- |
-| Smart Weight Monitoring | Automatic weight synchronization through IoT.  |
-| Health Dashboard        | A unified view of health metrics and progress. |
-| AI Food Scanning        | Intelligent food recognition and insights.     |
-| Meal Planning           | Personalized meal and nutrition planning.      |
-| Workout Recommendations | Goal-oriented workout suggestions.             |
-| Progress Tracking       | Monitor health improvements over time.         |
-| Digital Health Passport | Your health information in one place.          |
+| Feature | Description |
+|---|---|
+| Smart Weight Monitoring | Automatic weight synchronization through IoT. |
+| Health Dashboard | A unified view of health metrics and progress. |
+| AI Food Scanning | Intelligent food recognition and insights. |
+| Meal Planning | Personalized meal and nutrition planning. |
+| Workout Recommendations | Goal-oriented workout suggestions. |
+| Progress Tracking | Monitor health improvements over time. |
+| Digital Health Passport | Your health information in one place. |
 
 ## How It Works
 
@@ -44,35 +46,28 @@ flowchart TD
     C --> H[Digital Health Passport]
 ```
 
+## Downloads
+
+Download Nourix Health for your platform.
+
+| Platform | Architecture | Download |
+|---|---|---|
+| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_aarch64.dmg) |
+| macOS | Intel (x64) | [Download DMG](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_x64.dmg) |
+| Windows | ARM64 | [Download EXE](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_arm64-setup.exe) |
+| Linux | ARM64 | [Download TAR.GZ](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_aarch64.app.tar.gz) |
+
+[**View All Releases**](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)
+
 ## Technology Stack
 
-| Layer              | Technology    |
-| ------------------ | ------------- |
+| Layer | Technology |
+|---|---|
 | Mobile Application | To be updated |
-| Backend            | To be updated |
-| Database           | To be updated |
-| IoT Hardware       | To be updated |
-| AI Integration     | To be updated |
-
-## Getting Started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-```
-
-Navigate to the project:
-
-```bash
-cd YOUR_REPO
-```
-
-Install dependencies and run the project using the instructions for your development environment.
-
-## Project Preview
-
-Screenshots and demonstrations will be added here.
+| Backend | To be updated |
+| Database | To be updated |
+| IoT Hardware | To be updated |
+| AI Integration | To be updated |
 
 ## Roadmap
 
@@ -100,12 +95,12 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>NOURIX HEALTH\</strong>
-&#x20; \<br/>
-&#x20; Measure. Understand. Improve.
-&#x20; \<br/>\<br/>
-&#x20; Developed by \<strong>Nithil\</strong>
-&#x20; \<br/>
-&#x20; \<sub>© 2026 Nourix Health\</sub>
-\</p>
+<p align="center">
+  <strong>NOURIX HEALTH</strong>
+  <br/>
+  Measure. Understand. Improve.
+  <br/><br/>
+  Made by <strong>Nithil</strong>
+  <br/>
+  © 2026 Nourix Health
+</p>
