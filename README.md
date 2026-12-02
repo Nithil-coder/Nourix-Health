@@ -7,9 +7,9 @@
 An AI-powered health monitoring and wellness ecosystem.  
 Connecting smart IoT technology with intelligent health insights.
 
-[![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/stargazers)
-[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)
-[![Issues](https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge&color=222222)](https://github.com/YOUR_USERNAME/YOUR_REPO/issues)
+[![GitHub Stars](https://img.shields.io/github/stars/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/releases)
+[![Issues](https://img.shields.io/github/issues/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/issues)
 
 ---
 
@@ -52,12 +52,12 @@ Download Nourix Health for your platform.
 
 | Platform | Architecture | Download |
 |---|---|---|
-| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_aarch64.dmg) |
-| macOS | Intel (x64) | [Download DMG](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_x64.dmg) |
-| Windows | ARM64 | [Download EXE](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_1.0.0_arm64-setup.exe) |
-| Linux | ARM64 | [Download TAR.GZ](https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/Nourix.Health_aarch64.app.tar.gz) |
+| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_aarch64.dmg) |
+| macOS | Intel (x64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_x64.dmg) |
+| Windows | ARM64 | [Download EXE](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_arm64-setup.exe) |
+| Linux | ARM64 | [Download TAR.GZ](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_aarch64.app.tar.gz) |
 
-[**View All Releases**](https://github.com/YOUR_USERNAME/YOUR_REPO/releases)
+[**View All Releases**](https://github.com/Nithil-coder/Nourix-Health/releases)
 
 ## Technology Stack
 
