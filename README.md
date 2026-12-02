@@ -55,6 +55,8 @@ Download Nourix Health for your platform.
 
 [**View All Releases**](https://github.com/Nithil-coder/Nourix-Health/releases)
 
+If the app download is buggy use this online version : nourix-online.ai.studio
+
 ## Technology Stack
 
 | Layer | Technology |
