@@ -14,7 +14,7 @@ Connecting smart IoT technology with intelligent health insights.
 
 ---
 
-## About
+## **About**
 
 Nourix Health brings smart health monitoring and personalized wellness together in one connected ecosystem.
 
@@ -22,7 +22,7 @@ Powered by IoT and AI, it connects a smart weighing scale to a mobile applicatio
 
 From weight tracking to AI food scanning, meal planning, and workout recommendations, Nourix makes managing your health simpler and smarter.
 
-## Features
+## **Features**
 
 | Feature | Description |
 |---|---|
@@ -34,7 +34,7 @@ From weight tracking to AI food scanning, meal planning, and workout recommendat
 | Progress Tracking | Monitor health improvements over time. |
 | Digital Health Passport | Your health information in one place. |
 
-## How It Works
+## **How It Works**
 
 ```mermaid
 flowchart TD
@@ -46,49 +46,38 @@ flowchart TD
     C --> G[Workout Recommendations]
     C --> H[Digital Health Passport]
 
-## **Downloads**
 
+Downloads
 Download Nourix Health for your platform.
+Platform	Architecture	Download
+macOS	Apple Silicon (ARM64)	Download DMG
+macOS	Intel (x64)	Download DMG
+Windows	ARM64	Download EXE
+Linux	ARM64	Download TAR.GZ
 
-| Platform | Architecture | Download |
-|---|---|---|
-| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_aarch64.dmg) |
-| macOS | Intel (x64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_x64.dmg) |
-| Windows | ARM64 | [Download EXE](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_arm64-setup.exe) |
-| Linux | ARM64 | [Download TAR.GZ](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_aarch64.app.tar.gz) |
+View All Releases
+Technology Stack
+Layer	Technology
+Mobile Application	To be updated
+Backend	To be updated
+Database	To be updated
+IoT Hardware	To be updated
+AI Integration	To be updated
 
-[**View All Releases**](https://github.com/Nithil-coder/Nourix-Health/releases)
-
-## **Technology Stack**
-
-| Layer | Technology |
-|---|---|
-| Mobile Application | To be updated |
-| Backend | To be updated |
-| Database | To be updated |
-| IoT Hardware | To be updated |
-| AI Integration | To be updated |
-
-## **Roadmap**
-
-- [ ] Smart scale integration
-- [ ] IoT data synchronization
-- [ ] Health monitoring dashboard
-- [ ] AI food scanning
-- [ ] Personalized meal planning
-- [ ] Workout recommendations
-- [ ] Digital Health Passport
-- [ ] Health progress tracking
-
-## **Contributing**
-
+Roadmap
+- [x] Smart scale integration
+- [x] IoT data synchronization
+- [x] Health monitoring dashboard
+- [x] AI food scanning
+- [x] Personalized meal planning
+- [x] Workout recommendations
+- [x] Digital Health Passport
+- [x] Health progress tracking
+Contributing
 Contributions and suggestions are welcome.
-
 1. Fork the repository.
 2. Create a feature branch.
 3. Commit your changes.
 4. Submit a pull request.
-
-## **License**
-
-See the [LICENSE](LICENSE) file for details.
+License
+See the LICENSE file for details.
