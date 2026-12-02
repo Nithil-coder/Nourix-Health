@@ -1,102 +1,27 @@
-# NOURIX HEALTH
+# Nourix Health
 
-### Measure. Understand. Improve.
+Marketing site for **Nourix Health** — Measure. Understand. Improve.
 
-**Created by Nithil**
+Created by Nithil. The application repository is [Nithil-coder/Nourix-Health](https://github.com/Nithil-coder/Nourix-Health).
 
-An AI-powered health monitoring and wellness ecosystem.  
-Connecting smart IoT technology with intelligent health insights.
+This site is a React + Vite single page. Download links point at the installers published with GitHub release `1.0.0` (`First-Release`). The interface panels are designed previews, not captured screenshots.
 
-[![GitHub Stars](https://img.shields.io/github/stars/Nithil-coder/Nourix-Health?label=STARS&style=for-the-badge&logo=github&color=222222)](https://github.com/Nithil-coder/Nourix-Health/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/Nithil-coder/Nourix-Health/total?style=for-the-badge&label=DOWNLOADS&color=222222)](https://github.com/Nithil-coder/Nourix-Health/releases)
-[![Latest Release](https://img.shields.io/github/v/release/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/releases)
-[![Issues](https://img.shields.io/github/issues/Nithil-coder/Nourix-Health?style=for-the-badge&color=222222)](https://github.com/Nithil-coder/Nourix-Health/issues)
+## Preview locally
 
----
+Requirements: Node.js 20 or newer.
 
-## About
+```bash
+npm install
+npm run dev
+```
 
-Nourix Health brings smart health monitoring and personalized wellness together in one connected ecosystem.
+Open the address Vite prints, usually [http://localhost:5173](http://localhost:5173).
 
-Powered by IoT and AI, it connects a smart weighing scale to a mobile application, transforming everyday measurements into meaningful health insights.
+## Production build
 
-From weight tracking to AI food scanning, meal planning, and workout recommendations, Nourix makes managing your health simpler and smarter.
+```bash
+npm run build
+npm run preview
+```
 
-## Features
-
-| Feature | Description |
-|---|---|
-| Smart Weight Monitoring | Automatic weight synchronization through IoT. |
-| Health Dashboard | A unified view of health metrics and progress. |
-| AI Food Scanning | Intelligent food recognition and insights. |
-| Meal Planning | Personalized meal and nutrition planning. |
-| Workout Recommendations | Goal-oriented workout suggestions. |
-| Progress Tracking | Monitor health improvements over time. |
-| Digital Health Passport | Your health information in one place. |
-
-## How It Works
-
-1. **Smart Weighing Scale** – Captures weight measurements.
-2. **IoT Connectivity** – Transfers measurements to the application.
-3. **Nourix Mobile App** – Processes and displays health information.
-4. **AI Health Features** – Supports food scanning, meal planning, and workout recommendations.
-5. **Digital Health Passport** – Organizes health information in one place.
-
-## Downloads
-
-Download Nourix Health for your platform.
-
-| Platform | Architecture | Download |
-|---|---|---|
-| macOS | Apple Silicon (ARM64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_aarch64.dmg) |
-| macOS | Intel (x64) | [Download DMG](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_x64.dmg) |
-| Windows | ARM64 | [Download EXE](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_1.0.0_arm64-setup.exe) |
-| Linux | ARM64 | [Download TAR.GZ](https://github.com/Nithil-coder/Nourix-Health/releases/latest/download/Nourix.Health_aarch64.app.tar.gz) |
-
-[**View All Releases**](https://github.com/Nithil-coder/Nourix-Health/releases)
-
-## Technology Stack
-
-| Layer | Technology |
-|---|---|
-| Mobile Application | To be updated |
-| Backend | To be updated |
-| Database | To be updated |
-| IoT Hardware | To be updated |
-| AI Integration | To be updated |
-
-## Roadmap
-
-- [x] Smart scale integration
-- [x] IoT data synchronization
-- [x] Health monitoring dashboard
-- [x] AI food scanning
-- [x] Personalized meal planning
-- [x] Workout recommendations
-- [x] Digital Health Passport
-- [x] Health progress tracking
-
-## Contributing
-
-Contributions and suggestions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Submit a pull request.
-
-## License
-
-See the [LICENSE](LICENSE) file for details.
-
----
-
-<p align="center">
-  <strong>NOURIX HEALTH</strong>
-  <br/>
-  Measure. Understand. Improve.
-  <br/><br/>
-  Made by <strong>Nithil</strong>
-  <br/>
-  © 2026 Nourix Health
-</p>
+`npm run build` writes the static site to `dist`. `npm run preview` serves that folder so you can check the production build.
