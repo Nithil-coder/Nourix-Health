@@ -21,6 +21,7 @@ Nourix Health brings smart health monitoring and personalized wellness together 
 Powered by IoT and AI, it connects a smart weighing scale to a mobile application, transforming everyday measurements into meaningful health insights.
 
 From weight tracking to AI food scanning, meal planning, and workout recommendations, Nourix makes managing your health simpler and smarter.
+Online version : nourix-online.ai.studio
 
 ## Features
 
